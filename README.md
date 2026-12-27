@@ -3,6 +3,12 @@
 A top-down shooter with simulated cheats and a separate anti-cheat process that detects them. A learning project, built with AI assistance.
 
 ## Why
+
+
+
+https://github.com/user-attachments/assets/4e96169e-83b2-4f7e-a87d-609152c961bd
+
+
 I've played FPS games since I was a kid and now work in security. I wanted to explore how a cheater could be caught.
 
 ## Run it
